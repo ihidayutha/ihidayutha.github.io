@@ -117,3 +117,9 @@ https://drive.google.com/file/d/1sHzbhGOh2B3Kfs_EYoaWdMCfNEegkDZd/view?usp=drive
 
 F.  Nau, Histoire de Jean bar Aphtonia’, Revue de l'Orient chrétien 7 (1902), 97-135.
 https://drive.google.com/file/d/16YERWYvT3N99JG_oGoHGpWiCHIOjX527/view?usp=drivesdk
+
+DOCS
+https://docs.google.com/document/d/1DreUvnwS7rW_v2EDunA9PuKS3WzzT-9nABcpjM6zlAI/edit?usp=drivesdk
+
+PDF
+https://drive.google.com/file/d/10irlaXG901-eDbeJwl_0FNy7KZLnbHJG/view?usp=drivesdk
